@@ -4,7 +4,6 @@ include_once('db_connect.php');
 if (isset($_POST['registerbtn'])) {
     $error_message = "";
     $success_message = "";
-    
     $type_of_account = trim($_POST['type_of_account']);
     $name = trim($_POST['name']);
     $email = trim($_POST['email']);
